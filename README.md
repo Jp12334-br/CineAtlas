@@ -45,7 +45,7 @@ O projeto pretende reunir filmes, séries, documentários, animações, animes, 
 
 Mais do que um serviço convencional de streaming, o CineAtlas busca oferecer a experiência de visitar um **museu através da internet**, no qual cada obra audiovisual seja apresentada como expressão artística, documento histórico ou instrumento de reflexão sobre a sociedade.
 
-A plataforma será direcionada principalmente a cinéfilos, estudantes de cinema e estudantes das ciências humanas, sem restringir o acesso do público geral. O cinema brasileiro, as produções regionais e os novos cineastas terão atenção especial.
+A plataforma será direcionada principalmente a cinéfilos, estudantes de cinema e estudantes das ciências humanas, sem restringir o acesso do público geral. O cinema brasileiro e regional terá atenção especial, mas o acervo terá vocação mundial, sem concentração deliberada no Brasil ou nos Estados Unidos. Cinematografias africanas, asiáticas, europeias, latino-americanas, soviéticas e pós-soviéticas, do Oriente Médio e da Oceania terão espaço ao lado de obras contemporâneas e entretenimento para o público geral.
 
 A solução será construída em **Java com Spring Boot**, **PostgreSQL** e **Angular**, contando com processamento próprio de mídia, player integrado e um sistema de recomendação personalizada inspirado em técnicas utilizadas por grandes plataformas de streaming.
 
@@ -59,7 +59,7 @@ Democratizar o acesso ao patrimônio audiovisual e promover o encontro entre cin
 
 ### Visão
 
-Consolidar uma cinemateca digital de referência para cinéfilos, estudantes, professores, pesquisadores e produtores independentes, contribuindo para a valorização do audiovisual brasileiro e para a circulação de obras culturais de diferentes países e períodos históricos.
+Consolidar uma cinemateca digital de referência para cinéfilos, estudantes, professores, pesquisadores e produtores independentes, contribuindo para a valorização do audiovisual brasileiro e para a circulação de obras de todas as regiões, épocas, idiomas e tradições cinematográficas, incluindo produções populares, autorais e contemporâneas.
 
 ### Princípios
 
@@ -72,17 +72,20 @@ Consolidar uma cinemateca digital de referência para cinéfilos, estudantes, pr
 - A experiência artística deve conviver com acessibilidade e usabilidade.
 - A personalização deve incentivar descobertas, diversidade e autonomia, sem estimular consumo compulsivo.
 - A curadoria deve respeitar fontes, evidências históricas e diversidade cultural.
+- O cinema mundial não deve ser reduzido às indústrias dominantes; tradições menos representadas merecem visibilidade.
+- O acervo deve preservar a memória e apoiar a criação contemporânea, sem confundir qualidade artística com antiguidade ou dificuldade de acesso.
+- Entretenimento, lazer e descoberta cultural são formas legítimas de utilizar a plataforma.
 
 ## 3. Público-alvo
 
 | Público | Necessidades atendidas |
 | --- | --- |
-| Cinéfilos | Cinema clássico, de autor, experimental e internacional; críticas e descobertas culturais. |
+| Cinéfilos | Cinema clássico e contemporâneo, de autor, popular, experimental e internacional; críticas e descobertas culturais. |
 | Estudantes de cinema e audiovisual | História do cinema, direção, roteiro, fotografia, montagem, linguagem e movimentos cinematográficos. |
 | Estudantes de ciências humanas | Obras relacionadas à História, Filosofia, Sociologia, Antropologia, Geografia, Letras e áreas afins. |
 | Professores e pesquisadores | Referências, documentários, coleções didáticas e materiais complementares. |
 | Cineastas e produtores independentes | Divulgação de produções, portfólio artístico e aproximação com novos públicos. |
-| Público geral | Entretenimento gratuito, acessível e culturalmente diverso. |
+| Público geral | Entretenimento gratuito, acessível e culturalmente diverso, incluindo comédias, romances, aventuras, ação, suspense, terror, fantasia, animações e séries contemporâneas autorizadas. |
 
 O posicionamento prioriza os três primeiros segmentos. Não há necessidade de vínculo universitário para utilizar a plataforma.
 
@@ -94,7 +97,9 @@ Desenvolver e publicar uma plataforma de streaming cultural gratuita que possibi
 
 ### Objetivos específicos
 
-- Construir um acervo audiovisual nacional e internacional de acesso gratuito.
+- Construir um acervo audiovisual mundial de acesso gratuito, com diversidade geográfica, linguística, histórica e estética.
+- Ampliar a circulação de cinematografias pouco representadas, sem limitar a curadoria à produção brasileira, norte-americana ou ao cinema antigo.
+- Oferecer obras contemporâneas e entretenimento de diferentes gêneros ao público geral, por meio de licenças abertas e parcerias.
 - Valorizar o cinema brasileiro, inclusive produções de Mato Grosso e de outras regiões pouco representadas.
 - Disponibilizar documentários e fontes audiovisuais para ensino e pesquisa.
 - Oferecer espaço para novos artistas, estudantes e produtores independentes.
@@ -147,7 +152,12 @@ A paleta é uma proposta, não um design system final. As combinações devem se
 | O nascimento da sétima arte | Origens do cinema, cinema mudo e primeiras técnicas |
 | O século que mudou o mundo | Registros históricos e acontecimentos do século XX |
 | A condição humana | Filosofia, sociedade, trabalho e existência |
-| O cinema do amanhã | Produções independentes e cinema experimental |
+| O cinema do amanhã | Produções independentes, cinema contemporâneo e experimental |
+| Atlas do cinema mundial | Descoberta de cinematografias por países, regiões e tradições |
+| Cinema africano e suas diásporas | Diversidade de linguagens, gêneros e produções africanas e diaspóricas |
+| Cinema asiático | Japão, Coreia, China, Índia, Sudeste Asiático e outras cinematografias |
+| Além das fronteiras | Cinema soviético, pós-soviético e coproduções internacionais |
+| Sala de cinema | Entretenimento de diferentes gêneros para todos os públicos |
 
 ### Exposições temporárias sugeridas
 
@@ -159,6 +169,11 @@ A paleta é uma proposta, não um design system final. As combinações devem se
 - **O Brasil invisível:** questões sociais no cinema nacional.
 - **Novas lentes:** mostra de cinema universitário independente.
 - **Vozes do Pantanal:** cultura e audiovisual mato-grossense.
+- **Montagem e revolução estética:** história do cinema soviético.
+- **Áfricas em cena:** cinematografias africanas clássicas e contemporâneas.
+- **Horizontes asiáticos:** tradições cinematográficas do Leste, Sul e Sudeste Asiático.
+- **América Latina em movimento:** cinema latino-americano além do Brasil.
+- **Novos mundos:** produções contemporâneas, populares e independentes de diferentes países.
 
 Cada exposição poderá reunir obras, ensaios, uma apresentação curatorial, referências e contextualizações. A interface oferecerá também uma busca convencional para usuários que prefiram uma navegação direta.
 
@@ -219,6 +234,32 @@ Cada exposição poderá reunir obras, ensaios, uma apresentação curatorial, r
 
 O catálogo será formado por longas-metragens, curtas, séries, documentários, animações, animes e registros históricos. A organização incluirá gêneros tradicionais e classificações culturais, como cinema brasileiro, cinema mudo, expressionismo alemão, neorrealismo italiano, Nouvelle Vague, cinema soviético e cinema clássico japonês.
 
+### Política de diversidade geográfica e temporal
+
+A curadoria deverá buscar obras de todas as regiões, sem tratar cada continente como uma cultura homogênea. O Brasil terá destaque, mas não será o limite da plataforma. O recorte de cinema soviético deve distinguir a União Soviética como entidade histórica e as diferentes cinematografias das repúblicas que a compunham, bem como as produções posteriores à sua dissolução.
+
+| Região ou tradição | Exemplos de recortes para pesquisa |
+| --- | --- |
+| Brasil | Cinema nacional, regional, popular, autoral e independente |
+| América Latina e Caribe | Argentina, México, Cuba, Chile, Colômbia, Uruguai e outras cinematografias |
+| América do Norte | Canadá, Estados Unidos e suas diversas tradições independentes e populares |
+| Europa Ocidental | França, Itália, Alemanha, Portugal, Espanha, Reino Unido e países nórdicos |
+| Europa Oriental | Polônia, Tchéquia, Romênia, Hungria e outras cinematografias |
+| União Soviética e espaço pós-soviético | Cinema soviético, russo, ucraniano, georgiano, armênio e da Ásia Central |
+| África | Senegal, Nigéria, Egito, Angola, Moçambique, África do Sul e outros países |
+| Ásia Oriental | Japão, China, Coreia, Taiwan e outras tradições |
+| Sul e Sudeste Asiático | Índia, Bangladesh, Paquistão, Filipinas, Vietnã, Tailândia, Indonésia e outros países |
+| Oriente Médio | Irã, Turquia, Palestina, Líbano e outras cinematografias |
+| Oceania | Austrália, Nova Zelândia e produções das ilhas do Pacífico |
+
+O catálogo abrangerá cinema mudo, clássico, moderno e contemporâneo. Não será limitado a obras antigas, documentários ou cinema de autor: comédias, romances, ação, aventura, suspense, terror, fantasia, ficção científica, animações e séries terão espaço quando legalmente autorizadas. A curadoria especializada continuará sendo o posicionamento principal, sem excluir o público que busca simplesmente assistir a um bom filme.
+
+A aquisição de obras recentes dependerá principalmente de licenças abertas e acordos diretos com produtores, estudantes, festivais e distribuidoras. A autorização deverá cobrir os usos pretendidos, inclusive hospedagem, transcodificação, legendagem quando aplicável e exibição no player próprio. Gratuidade para assistir em outro site não autoriza download ou redistribuição.
+
+A navegação permitirá explorar por país de produção (inclusive coproduções), região, idioma original, década, movimento, gênero e período histórico. O título original e suas variantes traduzidas serão preservados. A prioridade de acessibilidade será oferecer legendas em português brasileiro devidamente autorizadas, preservando o áudio original e respeitando a obra.
+
+### Curadoria histórica e educacional
+
 Na área histórica, a curadoria poderá contemplar História do Brasil, República, Era Vargas, ditadura e redemocratização, Holocausto e direitos humanos, guerras mundiais, Guerra Fria, história da ciência e tecnologia, memória regional, cultura indígena e questões sociais. Materiais de propaganda ou violência histórica deverão receber contextualização crítica, referências e avisos adequados.
 
 ### Fontes para descoberta de obras
@@ -236,6 +277,16 @@ Na área histórica, a curadoria poderá contemplar História do Brasil, Repúbl
 | [Blender Studio](https://studio.blender.org/films/) | Animações e produções abertas; conferir licença e versão. |
 | [Japanese Animated Film Classics](https://animation.filmarchives.jp/en/index.html) | História da animação japonesa; assistir no acervo não equivale a autorização de redistribuição. |
 | [Tela Brasil](https://www.gov.br/pt-br/servicos/assistir-a-obras-audiovisuais-brasileiras-na-plataforma-tela-brasil) | Referência para descoberta do cinema brasileiro, não fonte automática de arquivos reutilizáveis. |
+| [FIAF — acervos online](https://www.fiafnet.org/filmsonline) e [diretório](https://www.fiafnet.org/directory) | Rede internacional para descobrir arquivos e contatar instituições em diferentes países. |
+| [Mosfilm](https://www.mosfilm.ru/cinema/) e [contatos](https://en.mosfilm.ru/contacts/) | Cinema soviético e russo; consultar titulares e condições de licenciamento. |
+| [European Film Gateway](https://www.europeanfilmgateway.eu/) | Acervos cinematográficos europeus; verificar direitos por item. |
+| [World Cinema Project / African Film Heritage Project](https://www.film-foundation.org/world-cinema) | Preservação e descoberta de cinematografias pouco representadas, incluindo cinema africano; restaurações não são automaticamente reutilizáveis. |
+| [Asian Film Archive](https://asianfilmarchive.org/collection/) | Patrimônio cinematográfico asiático, inclusive cinema independente do Sudeste Asiático. |
+| [Korean Film Archive](https://eng.koreafilm.or.kr/) | Cinema coreano, acervos e serviços de visualização; negociar direitos para hospedagem própria. |
+| [Indiancine.ma](https://indiancine.ma/about) | Pesquisa e descoberta de cinema indiano; consultar regras de direitos e uso. |
+| [Cinemateca Uruguaya](https://cinemateca.org.uy/archivo-filmico) | Preservação de obras uruguaias e internacionais; potencial contato institucional. |
+
+Essas fontes internacionais são pontos de pesquisa e possíveis contatos, não fornecedores ou parceiros já confirmados. Não há garantia de disponibilidade de arquivos para download, API, licença gratuita ou autorização para re-hospedagem.
 
 ### Obras candidatas para pesquisa
 
@@ -249,12 +300,23 @@ Na área histórica, a curadoria poderá contemplar História do Brasil, Repúbl
 | Animações abertas | Elephants Dream (2006); Big Buck Bunny (2008); Sintel (2010); Tears of Steel (2012); Hero (2018); Spring (2019). |
 | Animação japonesa histórica | Namakura Gatana (1917); Kumo to Tulip (1943); Momotaro: Umi no Shinpei (1945, contextualizar a propaganda de guerra). |
 | Seriados clássicos | The Phantom Empire (1935); Flash Gordon (1936); The Green Hornet (1940), com verificação por episódio. |
+| Cinema soviético | O Encouraçado Potemkin (1925); O Homem com uma Câmera (1929); Solaris (1972). |
+| Cinema europeu | Ladrões de Bicicleta (1948); La Jetée (1962). |
+| Cinema africano | A Negra de... (1966, Senegal/França); Touki Bouki (1973, Senegal). |
+| Cinema asiático | Rashomon (1950, Japão); Pather Panchali (1955, Índia); The Housemaid (1960, Coreia do Sul). |
+| Oriente Médio | A Separação (2011, Irã). |
+| América Latina | Memórias do Subdesenvolvimento (1968, Cuba). |
+| Cinema contemporâneo aberto | Consultar as produções recentes do Blender Studio e realizar chamadas de submissão de filmes independentes de diversos países e gêneros. |
+
+Os títulos mais recentes e diversas restaurações podem exigir licenças negociadas. São referências para orientar a curadoria, e não metas obrigatórias de publicação.
 
 ### Meta de lançamento e expansão
 
 O MVP terá como meta **30 a 50 obras devidamente verificadas**. Após a validação técnica e editorial, o acervo poderá crescer para 100 e posteriormente 150 obras, conforme a disponibilidade de conteúdo e recursos.
 
-Para um catálogo ampliado de 100 produções, uma distribuição indicativa seria: 30 clássicos internacionais, 25 obras brasileiras, 25 documentários históricos, 10 independentes e 10 animações. As categorias podem se sobrepor; os números são metas editoriais, não dados de mercado.
+Para um catálogo ampliado de 100 produções, propõe-se uma distribuição editorial inicial por origem principal: Brasil (15), demais países da América Latina e Caribe (12), América do Norte (10), Europa Ocidental (12), Europa Oriental e espaço soviético/pós-soviético (12), África (12), Ásia Oriental (10), Sul e Sudeste Asiático (8), Oriente Médio (6) e Oceania (3). São metas flexíveis, não dados de mercado nem quotas obrigatórias; coproduções manterão todos os países e serão contadas uma única vez para esta estimativa.
+
+Como eixo separado, buscar inicialmente 40 obras clássicas e de patrimônio, 35 contemporâneas (por exemplo, desde 2000) e 25 de períodos intermediários. Documentários, animações, obras independentes e gêneros populares atravessam esses recortes. Reservar espaço editorial visível ao entretenimento para o público geral, sem descaracterizar a proposta cultural. Ajustar as metas à disponibilidade legal, capacidade de tradução e recursos da equipe; não preencher lacunas com material não autorizado.
 
 ### Fluxo de produtores independentes
 
@@ -514,7 +576,7 @@ O pipeline deverá contemplar trabalhos idempotentes, tentativas controladas, li
 
 Desenvolver um mecanismo personalizado, inspirado em técnicas empregadas por grandes plataformas de streaming, mas direcionado à descoberta artística e ao conhecimento. Não se pretende reproduzir o algoritmo proprietário da Netflix.
 
-A recomendação deve combinar relevância individual, diversidade cultural, obras brasileiras, produções independentes e seleção editorial, evitando que o catálogo seja reduzido aos títulos mais populares.
+A recomendação deve combinar relevância individual, diversidade cultural, obras brasileiras, cinematografias de diferentes regiões, produções contemporâneas e independentes e seleção editorial, evitando que o catálogo seja reduzido aos títulos mais populares.
 
 ### Evolução prevista
 
@@ -587,6 +649,7 @@ flowchart TD
 - Para novos usuários, utilizar seleção editorial, interesses escolhidos voluntariamente e obras populares.
 - Oferecer recomendações de obras semelhantes mesmo a visitantes anônimos, sem precisar rastrear sua identidade.
 - Evitar repetição excessiva e garantir espaço para descobertas fora dos interesses predominantes.
+- Reordenar sugestões para reduzir concentração por país, idioma, época, gênero ou popularidade; oferecer seções como “Explore outros cinemas”, “Novas produções” e “Fora do seu radar”, sem impor escolhas ao usuário.
 - Priorizar obras não assistidas na seção de descobertas e separar a seção de continuidade.
 - Exibir justificativas simples, como 'Porque você demonstrou interesse em cinema mudo'.
 - Permitir desativação da personalização e exclusão do histórico.
@@ -594,7 +657,7 @@ flowchart TD
 
 ### Avaliação do algoritmo
 
-Serão consideradas métricas de qualidade como Precision@K, Recall@K e NDCG@K, com divisão temporal de dados para evitar vazamento de informação. Também deverão ser avaliadas diversidade, cobertura do catálogo e exposição de produções independentes. O objetivo não é apenas maximizar horas assistidas.
+Serão consideradas métricas de qualidade como Precision@K, Recall@K e NDCG@K, com divisão temporal de dados para evitar vazamento de informação. Também deverão ser avaliadas diversidade, cobertura do catálogo e exposição de produções independentes, contemporâneas e de cinematografias menos representadas. Medir a distribuição das impressões por país, região, idioma e década, considerando a composição e a disponibilidade legal do catálogo. O objetivo não é apenas maximizar horas assistidas.
 
 O [MovieLens](https://grouplens.org/datasets/movielens/) poderá ser usado em experimentos isolados, observadas as condições de sua licença. Ele não substitui os dados e a avaliação do público real do CineAtlas.
 
@@ -642,6 +705,8 @@ erDiagram
 ```
 
 A entidade `Work` representa a obra cultural; itens reproduzíveis representam um filme ou episódio; edições distinguem versões ou restaurações com mídias e direitos próprios. O detalhamento final deverá definir chaves, cardinalidades, unicidade, integridade referencial e tabelas associativas, incluindo a coerência entre episódio e obra.
+
+A classificação geográfica deverá admitir múltiplos países por obra, idiomas originais e títulos alternativos (por exemplo, tabelas `work_countries`, `work_languages`, `work_titles`), períodos históricos e entidades políticas históricas como a URSS, sem confundi-las com territórios atuais de licenciamento. Índices e filtros devem distinguir origem da obra, idioma e disponibilidade territorial.
 
 A busca inicial poderá utilizar recursos nativos do PostgreSQL, com índices e pesquisa textual; motores externos de busca só deverão ser introduzidos caso haja necessidade comprovada.
 
@@ -810,7 +875,8 @@ Com sprints indicativas de duas semanas, o planejamento corresponde a cerca de s
 - [ ] Implementar recomendação V1 e opções de privacidade.
 - [ ] Criar página inicial artística, galerias e ao menos uma exposição.
 - [ ] Publicar contextualizações e referências iniciais.
-- [ ] Selecionar e verificar 30 a 50 obras para lançamento.
+- [ ] Selecionar e verificar 30 a 50 obras para lançamento, buscando diversidade de regiões, épocas e gêneros, incluindo obras contemporâneas autorizadas.
+- [ ] Disponibilizar filtros por origem, idioma, época e gênero, com suporte a coproduções e títulos originais.
 - [ ] Concluir testes, backups, monitoramento, acessibilidade e deploy público.
 
 ### Evoluções posteriores
@@ -937,7 +1003,7 @@ Acreditamos que a arte e a cultura devem ser acessíveis a todos, independenteme
 
 O CineAtlas nasce com o propósito de preservar, compartilhar e celebrar o patrimônio audiovisual, oferecendo um espaço de descoberta para cinéfilos, estudantes, pesquisadores, artistas e todos aqueles que desejam compreender o mundo através das imagens.
 
-Queremos que cada visita seja uma experiência: atravessar épocas, conhecer diferentes sociedades, descobrir novas perspectivas e contemplar a arte em suas múltiplas formas.
+Queremos que cada visita seja uma experiência: atravessar épocas e fronteiras, conhecer diferentes sociedades, descobrir novas perspectivas e contemplar a arte em suas múltiplas formas. O cinema não pertence a uma única nação, idioma, época ou tradição. Preservamos o passado, celebramos o presente e abrimos espaço para os artistas do futuro. Também acreditamos no direito de simplesmente desfrutar de uma boa história, sem exigir formação acadêmica ou repertório cinéfilo.
 
 Não somos apenas uma plataforma para assistir a filmes. Somos um espaço para conhecer, refletir e experimentar a arte.
 
